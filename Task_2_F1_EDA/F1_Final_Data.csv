@@ -1,0 +1,121 @@
+Season,Round,Race,Circuit,Date,Driver,Constructor,Grid,Position,Points,Laps,Status,Position Gained
+2022,1,Bahrain Grand Prix,Bahrain International Circuit,2022-03-20,Charles Leclerc,Ferrari,1,1,26,57,Finished,0
+2022,1,Bahrain Grand Prix,Bahrain International Circuit,2022-03-20,Carlos Sainz,Ferrari,3,2,18,57,Finished,1
+2022,1,Bahrain Grand Prix,Bahrain International Circuit,2022-03-20,Lewis Hamilton,Mercedes,5,3,15,57,Finished,2
+2022,1,Bahrain Grand Prix,Bahrain International Circuit,2022-03-20,George Russell,Mercedes,9,4,12,57,Finished,5
+2022,1,Bahrain Grand Prix,Bahrain International Circuit,2022-03-20,Kevin Magnussen,Haas F1 Team,7,5,10,57,Finished,2
+2022,1,Bahrain Grand Prix,Bahrain International Circuit,2022-03-20,Valtteri Bottas,Alfa Romeo,6,6,8,57,Finished,0
+2022,1,Bahrain Grand Prix,Bahrain International Circuit,2022-03-20,Esteban Ocon,Alpine F1 Team,11,7,6,57,Finished,4
+2022,1,Bahrain Grand Prix,Bahrain International Circuit,2022-03-20,Yuki Tsunoda,AlphaTauri,16,8,4,57,Finished,8
+2022,1,Bahrain Grand Prix,Bahrain International Circuit,2022-03-20,Fernando Alonso,Alpine F1 Team,8,9,2,57,Finished,-1
+2022,1,Bahrain Grand Prix,Bahrain International Circuit,2022-03-20,Guanyu Zhou,Alfa Romeo,15,10,1,57,Finished,5
+2022,1,Bahrain Grand Prix,Bahrain International Circuit,2022-03-20,Mick Schumacher,Haas F1 Team,12,11,0,57,Finished,1
+2022,1,Bahrain Grand Prix,Bahrain International Circuit,2022-03-20,Lance Stroll,Aston Martin,19,12,0,57,Finished,7
+2022,1,Bahrain Grand Prix,Bahrain International Circuit,2022-03-20,Alexander Albon,Williams,14,13,0,57,Finished,1
+2022,1,Bahrain Grand Prix,Bahrain International Circuit,2022-03-20,Daniel Ricciardo,McLaren,18,14,0,57,Finished,4
+2022,1,Bahrain Grand Prix,Bahrain International Circuit,2022-03-20,Lando Norris,McLaren,13,15,0,57,Finished,-2
+2022,1,Bahrain Grand Prix,Bahrain International Circuit,2022-03-20,Nicholas Latifi,Williams,20,16,0,57,Finished,4
+2022,1,Bahrain Grand Prix,Bahrain International Circuit,2022-03-20,Nico Hülkenberg,Aston Martin,17,17,0,57,Finished,0
+2022,1,Bahrain Grand Prix,Bahrain International Circuit,2022-03-20,Sergio Pérez,Red Bull,4,18,0,56,Fuel pressure,-14
+2022,1,Bahrain Grand Prix,Bahrain International Circuit,2022-03-20,Max Verstappen,Red Bull,2,19,0,54,Fuel pressure,-17
+2022,1,Bahrain Grand Prix,Bahrain International Circuit,2022-03-20,Pierre Gasly,AlphaTauri,10,20,0,44,Power Unit,-10
+2022,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2022-03-27,Max Verstappen,Red Bull,4,1,25,50,Finished,3
+2022,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2022-03-27,Charles Leclerc,Ferrari,2,2,19,50,Finished,0
+2022,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2022-03-27,Carlos Sainz,Ferrari,3,3,15,50,Finished,0
+2022,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2022-03-27,Sergio Pérez,Red Bull,1,4,12,50,Finished,-3
+2022,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2022-03-27,George Russell,Mercedes,6,5,10,50,Finished,1
+2022,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2022-03-27,Esteban Ocon,Alpine F1 Team,5,6,8,50,Finished,-1
+2022,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2022-03-27,Lando Norris,McLaren,11,7,6,50,Finished,4
+2022,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2022-03-27,Pierre Gasly,AlphaTauri,9,8,4,50,Finished,1
+2022,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2022-03-27,Kevin Magnussen,Haas F1 Team,10,9,2,50,Finished,1
+2022,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2022-03-27,Lewis Hamilton,Mercedes,15,10,1,50,Finished,5
+2023,1,Bahrain Grand Prix,Bahrain International Circuit,2023-03-05,Max Verstappen,Red Bull,1,1,25,57,Finished,0
+2023,1,Bahrain Grand Prix,Bahrain International Circuit,2023-03-05,Sergio Pérez,Red Bull,2,2,18,57,Finished,0
+2023,1,Bahrain Grand Prix,Bahrain International Circuit,2023-03-05,Fernando Alonso,Aston Martin,5,3,15,57,Finished,2
+2023,1,Bahrain Grand Prix,Bahrain International Circuit,2023-03-05,Carlos Sainz,Ferrari,4,4,12,57,Finished,0
+2023,1,Bahrain Grand Prix,Bahrain International Circuit,2023-03-05,Lewis Hamilton,Mercedes,7,5,10,57,Finished,2
+2023,1,Bahrain Grand Prix,Bahrain International Circuit,2023-03-05,Lance Stroll,Aston Martin,8,6,8,57,Finished,2
+2023,1,Bahrain Grand Prix,Bahrain International Circuit,2023-03-05,George Russell,Mercedes,6,7,6,57,Finished,-1
+2023,1,Bahrain Grand Prix,Bahrain International Circuit,2023-03-05,Valtteri Bottas,Alfa Romeo,12,8,4,57,Finished,4
+2023,1,Bahrain Grand Prix,Bahrain International Circuit,2023-03-05,Pierre Gasly,Alpine F1 Team,20,9,2,57,Finished,11
+2023,1,Bahrain Grand Prix,Bahrain International Circuit,2023-03-05,Alexander Albon,Williams,15,10,1,57,Finished,5
+2023,1,Bahrain Grand Prix,Bahrain International Circuit,2023-03-05,Yuki Tsunoda,AlphaTauri,14,11,0,57,Finished,3
+2023,1,Bahrain Grand Prix,Bahrain International Circuit,2023-03-05,Logan Sargeant,Williams,16,12,0,56,Lapped,4
+2023,1,Bahrain Grand Prix,Bahrain International Circuit,2023-03-05,Kevin Magnussen,Haas F1 Team,17,13,0,56,Lapped,4
+2023,1,Bahrain Grand Prix,Bahrain International Circuit,2023-03-05,Nyck de Vries,AlphaTauri,19,14,0,56,Lapped,5
+2023,1,Bahrain Grand Prix,Bahrain International Circuit,2023-03-05,Nico Hülkenberg,Haas F1 Team,10,15,0,56,Lapped,-5
+2023,1,Bahrain Grand Prix,Bahrain International Circuit,2023-03-05,Guanyu Zhou,Alfa Romeo,13,16,0,56,Lapped,-3
+2023,1,Bahrain Grand Prix,Bahrain International Circuit,2023-03-05,Lando Norris,McLaren,11,17,0,55,Lapped,-6
+2023,1,Bahrain Grand Prix,Bahrain International Circuit,2023-03-05,Esteban Ocon,Alpine F1 Team,9,18,0,41,Retired,-9
+2023,1,Bahrain Grand Prix,Bahrain International Circuit,2023-03-05,Charles Leclerc,Ferrari,3,19,0,39,Retired,-16
+2023,1,Bahrain Grand Prix,Bahrain International Circuit,2023-03-05,Oscar Piastri,McLaren,18,20,0,13,Retired,-2
+2023,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2023-03-19,Sergio Pérez,Red Bull,1,1,25,50,Finished,0
+2023,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2023-03-19,Max Verstappen,Red Bull,15,2,19,50,Finished,13
+2023,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2023-03-19,Fernando Alonso,Aston Martin,2,3,15,50,Finished,-1
+2023,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2023-03-19,George Russell,Mercedes,3,4,12,50,Finished,-1
+2023,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2023-03-19,Lewis Hamilton,Mercedes,7,5,10,50,Finished,2
+2023,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2023-03-19,Carlos Sainz,Ferrari,4,6,8,50,Finished,-2
+2023,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2023-03-19,Charles Leclerc,Ferrari,12,7,6,50,Finished,5
+2023,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2023-03-19,Esteban Ocon,Alpine F1 Team,6,8,4,50,Finished,-2
+2023,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2023-03-19,Pierre Gasly,Alpine F1 Team,9,9,2,50,Finished,0
+2023,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2023-03-19,Kevin Magnussen,Haas F1 Team,13,10,1,50,Finished,3
+2024,1,Bahrain Grand Prix,Bahrain International Circuit,2024-03-02,Max Verstappen,Red Bull,1,1,26,57,Finished,0
+2024,1,Bahrain Grand Prix,Bahrain International Circuit,2024-03-02,Sergio Pérez,Red Bull,5,2,18,57,Finished,3
+2024,1,Bahrain Grand Prix,Bahrain International Circuit,2024-03-02,Carlos Sainz,Ferrari,4,3,15,57,Finished,1
+2024,1,Bahrain Grand Prix,Bahrain International Circuit,2024-03-02,Charles Leclerc,Ferrari,2,4,12,57,Finished,-2
+2024,1,Bahrain Grand Prix,Bahrain International Circuit,2024-03-02,George Russell,Mercedes,3,5,10,57,Finished,-2
+2024,1,Bahrain Grand Prix,Bahrain International Circuit,2024-03-02,Lando Norris,McLaren,7,6,8,57,Finished,1
+2024,1,Bahrain Grand Prix,Bahrain International Circuit,2024-03-02,Lewis Hamilton,Mercedes,9,7,6,57,Finished,2
+2024,1,Bahrain Grand Prix,Bahrain International Circuit,2024-03-02,Oscar Piastri,McLaren,8,8,4,57,Finished,0
+2024,1,Bahrain Grand Prix,Bahrain International Circuit,2024-03-02,Fernando Alonso,Aston Martin,6,9,2,57,Finished,-3
+2024,1,Bahrain Grand Prix,Bahrain International Circuit,2024-03-02,Lance Stroll,Aston Martin,12,10,1,57,Finished,2
+2024,1,Bahrain Grand Prix,Bahrain International Circuit,2024-03-02,Guanyu Zhou,Sauber,17,11,0,56,Lapped,6
+2024,1,Bahrain Grand Prix,Bahrain International Circuit,2024-03-02,Kevin Magnussen,Haas F1 Team,15,12,0,56,Lapped,3
+2024,1,Bahrain Grand Prix,Bahrain International Circuit,2024-03-02,Daniel Ricciardo,RB F1 Team,14,13,0,56,Lapped,1
+2024,1,Bahrain Grand Prix,Bahrain International Circuit,2024-03-02,Yuki Tsunoda,RB F1 Team,11,14,0,56,Lapped,-3
+2024,1,Bahrain Grand Prix,Bahrain International Circuit,2024-03-02,Alexander Albon,Williams,13,15,0,56,Lapped,-2
+2024,1,Bahrain Grand Prix,Bahrain International Circuit,2024-03-02,Nico Hülkenberg,Haas F1 Team,10,16,0,56,Lapped,-6
+2024,1,Bahrain Grand Prix,Bahrain International Circuit,2024-03-02,Esteban Ocon,Alpine F1 Team,19,17,0,56,Lapped,2
+2024,1,Bahrain Grand Prix,Bahrain International Circuit,2024-03-02,Pierre Gasly,Alpine F1 Team,20,18,0,56,Lapped,2
+2024,1,Bahrain Grand Prix,Bahrain International Circuit,2024-03-02,Valtteri Bottas,Sauber,16,19,0,56,Lapped,-3
+2024,1,Bahrain Grand Prix,Bahrain International Circuit,2024-03-02,Logan Sargeant,Williams,18,20,0,55,Lapped,-2
+2024,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2024-03-09,Max Verstappen,Red Bull,1,1,25,50,Finished,0
+2024,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2024-03-09,Sergio Pérez,Red Bull,3,2,18,50,Finished,1
+2024,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2024-03-09,Charles Leclerc,Ferrari,2,3,16,50,Finished,-1
+2024,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2024-03-09,Oscar Piastri,McLaren,5,4,12,50,Finished,1
+2024,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2024-03-09,Fernando Alonso,Aston Martin,4,5,10,50,Finished,-1
+2024,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2024-03-09,George Russell,Mercedes,7,6,8,50,Finished,1
+2024,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2024-03-09,Oliver Bearman,Ferrari,11,7,6,50,Finished,4
+2024,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2024-03-09,Lando Norris,McLaren,6,8,4,50,Finished,-2
+2024,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2024-03-09,Lewis Hamilton,Mercedes,8,9,2,50,Finished,-1
+2024,2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,2024-03-09,Nico Hülkenberg,Haas F1 Team,15,10,1,50,Finished,5
+2025,1,Australian Grand Prix,Albert Park Grand Prix Circuit,2025-03-16,Lando Norris,McLaren,1,1,25,57,Finished,0
+2025,1,Australian Grand Prix,Albert Park Grand Prix Circuit,2025-03-16,Max Verstappen,Red Bull,3,2,18,57,Finished,1
+2025,1,Australian Grand Prix,Albert Park Grand Prix Circuit,2025-03-16,George Russell,Mercedes,4,3,15,57,Finished,1
+2025,1,Australian Grand Prix,Albert Park Grand Prix Circuit,2025-03-16,Andrea Kimi Antonelli,Mercedes,16,4,12,57,Finished,12
+2025,1,Australian Grand Prix,Albert Park Grand Prix Circuit,2025-03-16,Alexander Albon,Williams,6,5,10,57,Finished,1
+2025,1,Australian Grand Prix,Albert Park Grand Prix Circuit,2025-03-16,Lance Stroll,Aston Martin,13,6,8,57,Finished,7
+2025,1,Australian Grand Prix,Albert Park Grand Prix Circuit,2025-03-16,Nico Hülkenberg,Sauber,17,7,6,57,Finished,10
+2025,1,Australian Grand Prix,Albert Park Grand Prix Circuit,2025-03-16,Charles Leclerc,Ferrari,7,8,4,57,Finished,-1
+2025,1,Australian Grand Prix,Albert Park Grand Prix Circuit,2025-03-16,Oscar Piastri,McLaren,2,9,2,57,Finished,-7
+2025,1,Australian Grand Prix,Albert Park Grand Prix Circuit,2025-03-16,Lewis Hamilton,Ferrari,8,10,1,57,Finished,-2
+2025,1,Australian Grand Prix,Albert Park Grand Prix Circuit,2025-03-16,Pierre Gasly,Alpine F1 Team,9,11,0,57,Finished,-2
+2025,1,Australian Grand Prix,Albert Park Grand Prix Circuit,2025-03-16,Yuki Tsunoda,RB F1 Team,5,12,0,57,Finished,-7
+2025,1,Australian Grand Prix,Albert Park Grand Prix Circuit,2025-03-16,Esteban Ocon,Haas F1 Team,19,13,0,57,Finished,6
+2025,1,Australian Grand Prix,Albert Park Grand Prix Circuit,2025-03-16,Oliver Bearman,Haas F1 Team,20,14,0,57,Finished,6
+2025,1,Australian Grand Prix,Albert Park Grand Prix Circuit,2025-03-16,Liam Lawson,Red Bull,18,15,0,46,Retired,3
+2025,1,Australian Grand Prix,Albert Park Grand Prix Circuit,2025-03-16,Gabriel Bortoleto,Sauber,15,16,0,45,Retired,-1
+2025,1,Australian Grand Prix,Albert Park Grand Prix Circuit,2025-03-16,Fernando Alonso,Aston Martin,12,17,0,32,Retired,-5
+2025,1,Australian Grand Prix,Albert Park Grand Prix Circuit,2025-03-16,Carlos Sainz,Williams,10,18,0,0,Retired,-8
+2025,1,Australian Grand Prix,Albert Park Grand Prix Circuit,2025-03-16,Jack Doohan,Alpine F1 Team,14,19,0,0,Retired,-5
+2025,1,Australian Grand Prix,Albert Park Grand Prix Circuit,2025-03-16,Isack Hadjar,RB F1 Team,11,20,0,0,Retired,-9
+2025,2,Chinese Grand Prix,Shanghai International Circuit,2025-03-23,Oscar Piastri,McLaren,1,1,25,56,Finished,0
+2025,2,Chinese Grand Prix,Shanghai International Circuit,2025-03-23,Lando Norris,McLaren,3,2,18,56,Finished,1
+2025,2,Chinese Grand Prix,Shanghai International Circuit,2025-03-23,George Russell,Mercedes,2,3,15,56,Finished,-1
+2025,2,Chinese Grand Prix,Shanghai International Circuit,2025-03-23,Max Verstappen,Red Bull,4,4,12,56,Finished,0
+2025,2,Chinese Grand Prix,Shanghai International Circuit,2025-03-23,Esteban Ocon,Haas F1 Team,11,5,10,56,Finished,6
+2025,2,Chinese Grand Prix,Shanghai International Circuit,2025-03-23,Andrea Kimi Antonelli,Mercedes,8,6,8,56,Finished,2
+2025,2,Chinese Grand Prix,Shanghai International Circuit,2025-03-23,Alexander Albon,Williams,10,7,6,56,Finished,3
+2025,2,Chinese Grand Prix,Shanghai International Circuit,2025-03-23,Oliver Bearman,Haas F1 Team,17,8,4,56,Finished,9
+2025,2,Chinese Grand Prix,Shanghai International Circuit,2025-03-23,Lance Stroll,Aston Martin,14,9,2,56,Finished,5
+2025,2,Chinese Grand Prix,Shanghai International Circuit,2025-03-23,Carlos Sainz,Williams,15,10,1,56,Finished,5
